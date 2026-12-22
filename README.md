@@ -62,3 +62,4 @@ Write down the base model name and revision in a file next to the adapter from d
 Peft Lib is an open source Python library; Windows, PyTorch, Hugging Face and model vendor names are trademarks of their respective owners. This page is an independent write up and is not affiliated with or endorsed by any of them.
 
 <!-- m:e3d26f17f2 -->
+
